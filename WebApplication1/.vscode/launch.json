@@ -1,0 +1,42 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C#: Debug startup project",
+      "type": "csharp-netcoredbg",
+      "request": "launch"
+    },
+    {
+      "name": "Run ProjectName",
+      "type": "devtools",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/src/MyProject/MyProject.csproj",
+      "withDebug": false
+    },
+    {
+      "name": "Launch Project (Development)",
+      "type": "devtools",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/src/MyProject/MyProject.csproj",
+      "launchProfile": "Development",
+      "withDebug": true
+    },
+    {
+      "name": "Launch ProjectName",
+      "type": "devtools",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/src/MyProject/MyProject.csproj",
+      "withDebug": true
+    },
+
+    {
+      "name": "C#: Debug Project",
+      "type": "csharp-netcoredbg",
+      "request": "launch",
+      "project": "${workspaceFolder}/Project/Project.csproj"
+    }
+  ]
+}
