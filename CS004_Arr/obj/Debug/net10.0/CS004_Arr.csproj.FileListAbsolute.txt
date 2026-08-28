@@ -1,0 +1,15 @@
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/bin/Debug/net10.0/CS004_Arr
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/bin/Debug/net10.0/CS004_Arr.deps.json
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/bin/Debug/net10.0/CS004_Arr.runtimeconfig.json
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/bin/Debug/net10.0/CS004_Arr.dll
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/bin/Debug/net10.0/CS004_Arr.pdb
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/CS004_Arr.GeneratedMSBuildEditorConfig.editorconfig
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/CS004_Arr.AssemblyInfoInputs.cache
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/CS004_Arr.AssemblyInfo.cs
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/CS004_Arr.csproj.CoreCompileInputs.cache
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/CS004_Arr.sourcelink.json
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/CS004_Arr.dll
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/refint/CS004_Arr.dll
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/CS004_Arr.pdb
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/CS004_Arr.genruntimeconfig.cache
+/Users/linhto/Documents/Programming/NET_core/CS004_Arr/obj/Debug/net10.0/ref/CS004_Arr.dll
