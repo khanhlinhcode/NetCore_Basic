@@ -1,0 +1,15 @@
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/bin/Debug/net10.0/CS007_Generic
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/bin/Debug/net10.0/CS007_Generic.deps.json
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/bin/Debug/net10.0/CS007_Generic.runtimeconfig.json
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/bin/Debug/net10.0/CS007_Generic.dll
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/bin/Debug/net10.0/CS007_Generic.pdb
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/CS007_Generic.GeneratedMSBuildEditorConfig.editorconfig
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/CS007_Generic.AssemblyInfoInputs.cache
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/CS007_Generic.AssemblyInfo.cs
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/CS007_Generic.csproj.CoreCompileInputs.cache
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/CS007_Generic.sourcelink.json
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/CS007_Generic.dll
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/refint/CS007_Generic.dll
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/CS007_Generic.pdb
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/CS007_Generic.genruntimeconfig.cache
+/Users/linhto/Documents/Programming/NET_core/CS007_Generic/obj/Debug/net10.0/ref/CS007_Generic.dll

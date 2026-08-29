@@ -1,0 +1,5 @@
+/Users/linhto/Documents/Programming/NET_core/CS006_KT/obj/Debug/net10.0/CS006_KT.GeneratedMSBuildEditorConfig.editorconfig
+/Users/linhto/Documents/Programming/NET_core/CS006_KT/obj/Debug/net10.0/CS006_KT.AssemblyInfoInputs.cache
+/Users/linhto/Documents/Programming/NET_core/CS006_KT/obj/Debug/net10.0/CS006_KT.AssemblyInfo.cs
+/Users/linhto/Documents/Programming/NET_core/CS006_KT/obj/Debug/net10.0/CS006_KT.csproj.CoreCompileInputs.cache
+/Users/linhto/Documents/Programming/NET_core/CS006_KT/obj/Debug/net10.0/CS006_KT.sourcelink.json
