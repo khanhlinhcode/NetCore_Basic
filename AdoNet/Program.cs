@@ -1,37 +1,48 @@
-﻿using System.Data.Common;
-using System.Data.SqlClient;
-namespace AdoNet
+using System;
+using System.Data.Common;
+using MySql.Data.MySqlClient;
+
+namespace AdoNet;
+
+internal static class Program
 {
-    class Program
+    private static void Main()
     {
-        static void Main(string[] args)
+        // Credentials are supplied at runtime; do not commit real passwords.
+        var password = Environment.GetEnvironmentVariable("ADO_NET_DB_PASSWORD");
+        if (string.IsNullOrWhiteSpace(password))
         {
-            // var sqlstringBuilder = new SqlConnectionStringBuilder();
-            var sqlstringBuilder = new MySql.Data.MySqlClient.MySqlConnectionStringBuilder();
+            Console.Error.WriteLine("Missing ADO_NET_DB_PASSWORD. See README.md for local setup.");
+            Environment.ExitCode = 1;
+            return;
+        }
 
-            sqlstringBuilder["Server"] = "127.0.0.1"; // không ghi ,3307 ở đây
-            sqlstringBuilder["Port"] = "3307";
-            sqlstringBuilder["Database"] = "MyDatabase";
-            sqlstringBuilder["User Id"] = "root";
-            sqlstringBuilder["Password"] = "abc123";
-            sqlstringBuilder["SslMode"] = "Disabled";
-            var sqlStringConnection = sqlstringBuilder.ToString();
-            // var sqlStringConnection ="Server=127.0.0.1,14330;Database=xtlab;User Id=sa;Password=Password123!;Encrypt=False;TrustServerCertificate=True;";
-            using var connection = new MySql.Data.MySqlClient.MySqlConnection(sqlStringConnection);
-            Console.WriteLine(connection.State);
+        var connectionSettings = new MySqlConnectionStringBuilder
+        {
+            Server = Environment.GetEnvironmentVariable("ADO_NET_DB_HOST") ?? "127.0.0.1",
+            Database = Environment.GetEnvironmentVariable("ADO_NET_DB_NAME") ?? "MyDatabase",
+            UserID = Environment.GetEnvironmentVariable("ADO_NET_DB_USER") ?? "net_demo",
+            Password = password
+        };
+        connectionSettings.Port = uint.TryParse(Environment.GetEnvironmentVariable("ADO_NET_DB_PORT"), out var port) ? port : 3307;
+
+        try
+        {
+            using var connection = new MySqlConnection(connectionSettings.ConnectionString);
             connection.Open();
-            Console.WriteLine("Connection opened successfully.");
-            // truy van
-            using DbCommand command = connection.CreateCommand();
-            command.Connection = connection;
-            command.CommandText = "SELECT * FROM Sanpham LIMIT 10";
-            var datareader = command.ExecuteReader();
-            while (datareader.Read())
-            {
-                Console.WriteLine($"{datareader["TenSanpham"],10} gia{datareader["Gia"],10}");
-            }
 
-            connection.Close();
+            using DbCommand command = connection.CreateCommand();
+            command.CommandText = "SELECT TenSanpham, Gia FROM Sanpham LIMIT 10";
+            using var reader = command.ExecuteReader();
+            while (reader.Read())
+            {
+                Console.WriteLine($"{reader["TenSanpham"]}: {reader["Gia"]}");
+            }
+        }
+        catch (MySqlException exception)
+        {
+            Console.Error.WriteLine($"MySQL connection/query failed (code {exception.Number}). Check local database configuration.");
+            Environment.ExitCode = 1;
         }
     }
 }

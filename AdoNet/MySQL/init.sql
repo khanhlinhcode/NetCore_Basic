@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS Sanpham (
+  Id INT AUTO_INCREMENT PRIMARY KEY,
+  TenSanpham VARCHAR(100) NOT NULL,
+  Gia DECIMAL(12,2) NOT NULL
+);
+
+INSERT INTO Sanpham (TenSanpham, Gia)
+VALUES ('Sample Product A', 150000.00), ('Sample Product B', 275000.00);

@@ -1,0 +1,12 @@
+# .NET compilation outputs
+**/bin/
+**/obj/
+
+# Local secrets and IDE files
+.env
+.env.*
+!.env.example
+**/appsettings.Local.json
+.vs/
+.idea/
+.DS_Store
